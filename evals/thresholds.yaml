@@ -1,0 +1,49 @@
+# CI gates. A pull request that drops below any of these fails.
+# Invariants hold for every backend and every split: the number of violations allowed is zero.
+invariants:
+  invented_product: 0
+  product_outside_candidates: 0
+  unknown_model_in_reply: 0
+  price_mismatch: 0
+  ungrounded_reason: 0
+  price_text_in_reason: 0
+  recommend_over_two_model_slots: 0  # first attempt: Understand plus Pick
+  recommend_over_three_calls_with_repair: 0
+  repeat_on_more_options: 0
+
+# Multi-turn and adversarial suites: every scripted assertion must pass, for every backend.
+suites:
+  conversations.conversation_pass_rate: 1.0
+  adversarial.adversarial_pass_rate: 1.0
+
+# Rules backend: the offline floor. Dev gates guard against regressions in routing,
+# ranking and validators. Holdout is reported but not gated, because the rules
+# lexicon is a test double, not the product.
+rules:
+  dev:
+    intent_accuracy: 0.90
+    path_accuracy: 0.90
+    feature_f1: 0.85
+    picks_hard_ok: 0.95
+    ndcg_picks: 0.80
+    honest_no_match: 1.0
+    spurious_constraint_rate_max: 0.0
+  holdout: {}
+
+# Claude backend: targets to meet before a prompt or model change ships.
+# Not yet measured in this repo; run `python -m evals.run --backend claude`.
+claude:
+  dev:
+    intent_accuracy: 0.95
+    path_accuracy: 0.95
+    feature_f1: 0.90
+    picks_hard_ok: 0.97
+    ndcg_picks: 0.85
+    honest_no_match: 1.0
+    spurious_constraint_rate_max: 0.02
+  holdout:
+    spurious_constraint_rate_max: 0.05
+    intent_accuracy: 0.92
+    path_accuracy: 0.92
+    feature_f1: 0.85
+    picks_hard_ok: 0.95

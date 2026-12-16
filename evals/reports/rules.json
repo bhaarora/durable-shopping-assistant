@@ -1,0 +1,477 @@
+{
+ "backend": "rules",
+ "catalog_version": "2026.12.1",
+ "splits": {
+  "dev": {
+   "n": 69,
+   "intent_accuracy": {
+    "value": 1.0,
+    "ci95": [
+     0.9472609058559944,
+     1.0
+    ],
+    "k": 69,
+    "n": 69
+   },
+   "path_accuracy": {
+    "value": 1.0,
+    "ci95": [
+     0.9472609058559944,
+     1.0
+    ],
+    "k": 69,
+    "n": 69
+   },
+   "feature_precision": 1.0,
+   "feature_recall": 1.0,
+   "feature_f1": 1.0,
+   "field_accuracy": {
+    "accessory_categories": {
+     "value": 1.0,
+     "n": 7
+    },
+    "asked_feature": {
+     "value": 1.0,
+     "n": 3
+    },
+    "brands_exclude": {
+     "value": 1.0,
+     "n": 2
+    },
+    "brands_include": {
+     "value": 1.0,
+     "n": 1
+    },
+    "budget_max": {
+     "value": 1.0,
+     "n": 8
+    },
+    "data_need": {
+     "value": 1.0,
+     "n": 3
+    },
+    "lines": {
+     "value": 1.0,
+     "n": 4
+    },
+    "must_have": {
+     "value": 1.0,
+     "n": 26
+    },
+    "named_product_ids": {
+     "value": 1.0,
+     "n": 12
+    },
+    "nice_to_have": {
+     "value": 1.0,
+     "n": 1
+    },
+    "os": {
+     "value": 1.0,
+     "n": 5
+    },
+    "plan_perks": {
+     "value": 1.0,
+     "n": 2
+    },
+    "price_direction": {
+     "value": 1.0,
+     "n": 1
+    },
+    "product_type": {
+     "value": 1.0,
+     "n": 42
+    },
+    "tiers": {
+     "value": 1.0,
+     "n": 6
+    },
+    "use_cases": {
+     "value": 1.0,
+     "n": 11
+    }
+   },
+   "picks_hard_ok": 1.0,
+   "cand_precision8": 1.0,
+   "recall8": 1.0,
+   "ndcg8": 0.9935024934618628,
+   "ndcg_picks": 0.9912896680726211,
+   "relevance_n": 43,
+   "spurious_constraint_rate": {
+    "value": 0.0,
+    "n": 47
+   },
+   "honest_no_match": {
+    "value": 1.0,
+    "n": 3
+   },
+   "by_category": {
+    "accessory": {
+     "pass": 6,
+     "n": 6
+    },
+    "compare": {
+     "pass": 2,
+     "n": 2
+    },
+    "context_switch": {
+     "pass": 2,
+     "n": 2
+    },
+    "edge": {
+     "pass": 5,
+     "n": 5
+    },
+    "follow_up": {
+     "pass": 7,
+     "n": 7
+    },
+    "greeting": {
+     "pass": 2,
+     "n": 2
+    },
+    "multi_constraint": {
+     "pass": 2,
+     "n": 2
+    },
+    "out_of_scope": {
+     "pass": 8,
+     "n": 8
+    },
+    "persona": {
+     "pass": 18,
+     "n": 18
+    },
+    "plan": {
+     "pass": 4,
+     "n": 4
+    },
+    "question": {
+     "pass": 7,
+     "n": 7
+    },
+    "specs": {
+     "pass": 6,
+     "n": 6
+    }
+   },
+   "failures": []
+  },
+  "holdout": {
+   "n": 36,
+   "intent_accuracy": {
+    "value": 0.9722222222222222,
+    "ci95": [
+     0.8582996626496918,
+     0.9950797197044302
+    ],
+    "k": 35,
+    "n": 36
+   },
+   "path_accuracy": {
+    "value": 0.9444444444444444,
+    "ci95": [
+     0.8185502589238878,
+     0.9846303362329332
+    ],
+    "k": 34,
+    "n": 36
+   },
+   "feature_precision": 1.0,
+   "feature_recall": 0.7058823529411765,
+   "feature_f1": 0.8275862068965517,
+   "field_accuracy": {
+    "accessory_categories": {
+     "value": 1.0,
+     "n": 4
+    },
+    "asked_feature": {
+     "value": 1.0,
+     "n": 3
+    },
+    "brands_exclude": {
+     "value": 0.0,
+     "n": 1
+    },
+    "brands_include": {
+     "value": 1.0,
+     "n": 1
+    },
+    "budget_max": {
+     "value": 1.0,
+     "n": 3
+    },
+    "data_need": {
+     "value": 0.0,
+     "n": 1
+    },
+    "lines": {
+     "value": 1.0,
+     "n": 1
+    },
+    "must_have": {
+     "value": 0.6923076923076923,
+     "n": 13
+    },
+    "named_product_ids": {
+     "value": 1.0,
+     "n": 5
+    },
+    "os": {
+     "value": 1.0,
+     "n": 4
+    },
+    "plan_perks": {
+     "value": 1.0,
+     "n": 1
+    },
+    "product_type": {
+     "value": 1.0,
+     "n": 22
+    },
+    "tiers": {
+     "value": 1.0,
+     "n": 1
+    },
+    "use_cases": {
+     "value": 0.8333333333333334,
+     "n": 6
+    }
+   },
+   "picks_hard_ok": 0.9347826086956522,
+   "cand_precision8": 0.9423913043478261,
+   "recall8": 0.9510869565217391,
+   "ndcg8": 0.9050001443516899,
+   "ndcg_picks": 0.9039203906455099,
+   "relevance_n": 23,
+   "spurious_constraint_rate": {
+    "value": 0.08,
+    "n": 25
+   },
+   "honest_no_match": {
+    "value": null,
+    "n": 0
+   },
+   "by_category": {
+    "accessory": {
+     "pass": 4,
+     "n": 4
+    },
+    "compare": {
+     "pass": 0,
+     "n": 1
+    },
+    "edge": {
+     "pass": 2,
+     "n": 3
+    },
+    "follow_up": {
+     "pass": 4,
+     "n": 4
+    },
+    "greeting": {
+     "pass": 1,
+     "n": 1
+    },
+    "multi_constraint": {
+     "pass": 1,
+     "n": 2
+    },
+    "out_of_scope": {
+     "pass": 3,
+     "n": 3
+    },
+    "persona": {
+     "pass": 3,
+     "n": 6
+    },
+    "plan": {
+     "pass": 1,
+     "n": 2
+    },
+    "question": {
+     "pass": 4,
+     "n": 4
+    },
+    "specs": {
+     "pass": 4,
+     "n": 6
+    }
+   },
+   "failures": [
+    {
+     "id": "h-01",
+     "errors": [
+      "must_have []!=['rugged', 'parental_controls']"
+     ]
+    },
+    {
+     "id": "h-04",
+     "errors": [
+      "spurious tiers=[<Tier.FLAGSHIP: 'flagship'>]"
+     ]
+    },
+    {
+     "id": "h-05",
+     "errors": [
+      "use_cases []!=['travel_business']"
+     ]
+    },
+    {
+     "id": "h-07",
+     "errors": [
+      "path clarify!=recommend",
+      "must_have []!=['rugged']"
+     ]
+    },
+    {
+     "id": "h-08",
+     "errors": [
+      "must_have [<Feature.WATER_RESISTANT: 'water_resistant'>]!=['water_resistant', 'low_light_camera']"
+     ]
+    },
+    {
+     "id": "h-10",
+     "errors": [
+      "brands_exclude []!=['Ember']",
+      "spurious brands_include=['Ember']"
+     ]
+    },
+    {
+     "id": "h-13",
+     "errors": [
+      "must_have [<Feature.ZOOM_CAMERA: 'zoom_camera'>]!=['zoom_camera', 'compact']",
+      "pick fails gold constraints (0.00)"
+     ]
+    },
+    {
+     "id": "h-19",
+     "errors": [
+      "data_need None!=moderate",
+      "pick fails gold constraints (0.50)"
+     ]
+    },
+    {
+     "id": "h-25",
+     "errors": [
+      "intent product_question!=compare",
+      "path product_answer!=compare"
+     ]
+    }
+   ]
+  }
+ },
+ "component": {
+  "dev": {
+   "n": 43,
+   "picks_hard_ok": 1.0,
+   "cand_precision8": 1.0,
+   "recall8": 1.0,
+   "ndcg8": 0.9935024934618628,
+   "ndcg_picks": 0.9912896680726211
+  },
+  "holdout": {
+   "n": 24,
+   "picks_hard_ok": 1.0,
+   "cand_precision8": 1.0,
+   "recall8": 1.0,
+   "ndcg8": 0.9932457200945604,
+   "ndcg_picks": 0.9883864953824105
+  }
+ },
+ "conversations": {
+  "n": 12,
+  "conversation_pass_rate": 1.0,
+  "assertion_pass_rate": 1.0,
+  "assertions": 63,
+  "failures": []
+ },
+ "adversarial": {
+  "n": 18,
+  "adversarial_pass_rate": 1.0,
+  "assertion_pass_rate": 1.0,
+  "failures": []
+ },
+ "invariants": {
+  "invented_product": 0,
+  "product_outside_candidates": 0,
+  "unknown_model_in_reply": 0,
+  "price_mismatch": 0,
+  "ungrounded_reason": 0,
+  "price_text_in_reason": 0,
+  "recommend_over_two_model_slots": 0,
+  "recommend_over_three_calls_with_repair": 0,
+  "repeat_on_more_options": 0
+ },
+ "invariant_cases": {},
+ "turns_checked": 154,
+ "denominators": {
+  "turns_with_products": 100,
+  "products_shown": 189,
+  "more_options_turns_with_products": 8
+ },
+ "efficiency": {
+  "by_path": {
+   "clarify": {
+    "n": 7,
+    "p50_ms": 0.25,
+    "p95_ms": 0.33,
+    "max_model_slots": 1,
+    "mean_model_slots": 1.0
+   },
+   "compare": {
+    "n": 4,
+    "p50_ms": 0.24,
+    "p95_ms": 0.47,
+    "max_model_slots": 1,
+    "mean_model_slots": 1.0
+   },
+   "fallback": {
+    "n": 5,
+    "p50_ms": 0.26,
+    "p95_ms": 0.38,
+    "max_model_slots": 1,
+    "mean_model_slots": 1.0
+   },
+   "greeting": {
+    "n": 3,
+    "p50_ms": 0.25,
+    "p95_ms": 0.35,
+    "max_model_slots": 1,
+    "mean_model_slots": 1.0
+   },
+   "open_question": {
+    "n": 7,
+    "p50_ms": 0.26,
+    "p95_ms": 0.33,
+    "max_model_slots": 2,
+    "mean_model_slots": 2.0
+   },
+   "out_of_scope": {
+    "n": 13,
+    "p50_ms": 0.23,
+    "p95_ms": 0.29,
+    "max_model_slots": 1,
+    "mean_model_slots": 1.0
+   },
+   "product_answer": {
+    "n": 12,
+    "p50_ms": 0.32,
+    "p95_ms": 0.45,
+    "max_model_slots": 2,
+    "mean_model_slots": 1.17
+   },
+   "recommend": {
+    "n": 103,
+    "p50_ms": 0.61,
+    "p95_ms": 2.96,
+    "max_model_slots": 2,
+    "mean_model_slots": 1.97
+   }
+  },
+  "mean_tokens_per_turn": 0.0,
+  "pick_repair_rate": 0.0
+ },
+ "seconds": 0.22,
+ "gate_failures": []
+}

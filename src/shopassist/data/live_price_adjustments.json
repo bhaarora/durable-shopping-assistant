@@ -1,0 +1,12 @@
+{
+  "note": "Simulates the live pricing service drifting from the nightly catalog snapshot. Fictional.",
+  "adjustments": {
+    "halo-16": -100,
+    "borealis-peak-x": -150,
+    "dune-max-7": -50,
+    "aster-wave-6": 30,
+    "cobalt-trek-r3": -20,
+    "ember-play-8": -50,
+    "soundloop-buds-pro": -30
+  }
+}
