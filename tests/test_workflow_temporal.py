@@ -119,7 +119,8 @@ async def test_idle_session_ends(client):
     q, sid = f"q-{uuid.uuid4().hex}", uuid.uuid4().hex
     async with worker(client, q):
         await turn(client, q, sid, "hi", idle_timeout_s=2)
-        outcome = await client.get_workflow_handle(f"shop-{sid}").result()
+        # A bare handle has no return type, so the result would decode to a dict. Type it.
+        outcome = await client.get_workflow_handle_for(ShoppingSessionWorkflow.run, f"shop-{sid}").result()
     assert outcome.ended_by == "idle" and outcome.turns == 1
 
 
